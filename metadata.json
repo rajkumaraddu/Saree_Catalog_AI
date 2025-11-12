@@ -1,0 +1,5 @@
+{
+  "name": "Saree Catalog AI",
+  "description": "An AI-powered app that generates high-resolution catalog images for a saree shop. Users can upload saree images and the app will generate realistic 4K/8K visuals of Indian models wearing the exact saree, preserving all details. Includes options for style, background, and watermarking.",
+  "requestFramePermissions": []
+}
